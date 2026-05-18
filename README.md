@@ -37,7 +37,7 @@ An end-to-end Computer Vision and Machine Learning framework designed for real-t
 ├── database/                                                # SQL schemas and initialization tables
 └── README.md                                                # Documentation
 ```
-##⚙️ Prerequisites & Setup
+⚙️ Prerequisites & Setup
 1. Environment Setup
 Clone this repository to your local machine or mount your working workspace in Google Colab:
 
@@ -98,5 +98,5 @@ Push to the Branch (git push origin feature/AmazingFeature)
 
 Open a Pull Request
 
-##📄 License
+📄 License
 Distributed under the MIT License. See LICENSE for more information.
