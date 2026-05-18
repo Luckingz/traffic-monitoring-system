@@ -64,7 +64,7 @@ db_config = {
     "password": "your_password",
     "database": "traffic_monitoring_db"
 }
-💻 How To Run
+## 💻 How To Run
 Open Intelligent_Traffic_Monitoring_and_Analysis_System.ipynb in Google Colab or a local Jupyter Notebook instance.
 
 If using Colab, click Edit > Clear all outputs before initiating execution to maintain low overhead.
@@ -73,7 +73,7 @@ Configure your input video source path (supports .mp4, .avi, or live RTSP stream
 
 Run all cells sequentially. The engine will read the video stream, draw predicted bounding boxes, compile counts, and store analytical aggregations directly to your database.
 
-📊 Analytics & Reporting
+## 📊 Analytics & Reporting
 The system tracks and logs key metrics over custom time intervals, generating insights such as:
 
 Hourly/Daily Vehicle Volume Counts
@@ -84,7 +84,7 @@ Vehicle Class Distributions (e.g., Ratio of private commuter cars vs. commercial
 
 These metrics can be visualised through the integrated visualization cells to help municipal urban developers optimize traffic lights and road capacity planning.
 
-🤝 Contributing
+## 🤝 Contributing
 Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated.
 
 Fork the Project
@@ -97,5 +97,5 @@ Push to the Branch (git push origin feature/AmazingFeature)
 
 Open a Pull Request
 
-📄 License
+##📄 License
 Distributed under the MIT License. See LICENSE for more information.
