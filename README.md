@@ -28,7 +28,7 @@ An end-to-end Computer Vision and Machine Learning framework designed for real-t
 
 ---
 
-## 📂 Project Structure
+📂 Project Structure
 
 ```text
 ├── Intelligent_Traffic_Monitoring_and_Analysis_System.ipynb  # Core implementation notebook
@@ -36,7 +36,8 @@ An end-to-end Computer Vision and Machine Learning framework designed for real-t
 ├── scripts/                                                 # Auxiliary utility scripts
 ├── database/                                                # SQL schemas and initialization tables
 └── README.md                                                # Documentation
-⚙️ Prerequisites & Setup
+```
+##⚙️ Prerequisites & Setup
 1. Environment Setup
 Clone this repository to your local machine or mount your working workspace in Google Colab:
 
